@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Painel FF</title>
+  <style>
+    /* Fundo da página */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle, #1b0022 0%, #020005 70%);
+      font-family: Arial, sans-serif;
+      color: #fff;
+    }
+
+    /* Caixa do painel */
+    .painel {
+      width: 380px;
+      padding: 20px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #090015, #1a0033);
+      box-shadow: 0 0 25px rgba(255, 0, 255, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      position: relative;
+    }
+
+    /* Título */
+    .painel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .painel-titulo {
+      font-size: 18px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .status {
+      font-size: 12px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(0, 255, 120, 0.18);
+      border: 1px solid rgba(0, 255, 120, 0.7);
+      color: #00ff88;
+    }
+
+    /* Linha separadora */
+    .linha {
+      height: 1px;
+      background: linear-gradient(to right, transparent, rgba(255,255,255,0.5), transparent);
+      margin-bottom: 15px;
+    }
+
+    /* Grupo de opções */
+    .grupo {
+      margin-bottom: 14px;
+    }
+
+    .grupo-titulo {
+      font-size: 13px;
+      text-transform: uppercase;
+      opacity: 0.7;
+      margin-bottom: 6px;
+    }
+
+    .opcao {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 0;
+      font-size: 14px;
+    }
+
+    /* Switchzinho (on/off) */
+    .switch {
+      position: relative;
+      width: 42px;
+      height: 22px;
+    }
+
+    .switch input {
+      display: none;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background-color: #444;
+      border-radius: 999px;
+      transition: .3s;
+    }
+
+    .slider::before {
+      content: "";
+      position: absolute;
+      height: 16px;
+      width: 16px;
+      left: 3px;
+      top: 3px;
+      background-color: #fff;
+      border-radius: 50%;
+      transition: .3s;
+    }
+
+    .switch input:checked + .slider {
+      background: linear-gradient(135deg, #ff00ff, #00ffff);
+      box-shadow: 0 0 12px rgba(255, 0, 255, 0.8);
+    }
+
+    .switch input:checked + .slider::before {
+      transform: translateX(18px);
+    }
+
+    /* Botão principal */
+    .botao-start {
+      width: 100%;
+      margin-top: 8px;
+      padding: 10px 0;
+      border: none;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: bold;
+      text-transform: uppercase;
+      cursor: pointer;
+      background: linear-gradient(135deg, #ff00ff, #ffae00);
+      color: #000;
+      box-shadow: 0 0 18px rgba(255, 0, 150, 0.7);
+      transition: transform .1s, box-shadow .1s, filter .1s;
+    }
+
+    .botao-start:active {
+      transform: scale(0.97);
+      box-shadow: 0 0 8px rgba(255, 0, 150, 0.4);
+      filter: brightness(0.9);
+    }
+
+    /* Info embaixo */
+    .creditos {
+      margin-top: 8px;
+      font-size: 11px;
+      opacity: 0.6;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="painel">
+    <div class="painel-header">
+      <div class="painel-titulo">@icexiters</div>
+      <div class="status">ONLINE</div>
+    </div>
+
+    <div class="linha"></div>
+
+    <div class="grupo">
+      <div class="grupo-titulo">FUNÇÕES</div>
+
+      <div class="opcao">
+        <span>Ativar Aimbot</span>
+        <label class="switch">
+          <input type="checkbox" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="opcao">
+        <span>Aumentar Precisão</span>
+        <label class="switch">
+          <input type="checkbox" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <div class="grupo">
+      <div class="grupo-titulo">Desempenho</div>
+
+      <div class="opcao">
+        <span>Aumentar fps</span>
+        <label class="switch">
+          <input type="checkbox" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="opcao">
+        <span>Fov</span>
+        <label class="switch">
+          <input type="checkbox" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <button class="botao-start" onclick="iniciarPainel()">
+      Injetar
+    </button>
+
+    <div class="creditos">
+      Ativar no treinamento 
+    </div>
+  </div>
+
+<script>
+  function iniciarPainel() {
+    window.location.href = "https://apps.apple.com/app/id1300146617";
+  }
+</script>
+
+ 
+</body>
+</html>
